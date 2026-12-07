@@ -76,9 +76,9 @@
       image: "p1.jpeg",
       description:
         "Built an interactive Excel dashboard tracking Total sales, profit, and regional performance across .",
-      tools: ["Power BI", "DAX", "SQL", "Excel"],
-      insight:
-        "Identified that 22% of SKUs drove 74% of net profit while high-return categories eroded margins by 11% in Q4.",
+      tools: ["Excel"],
+      insight:""
+      ,
       githubUrl: "https://github.com/your-github-username/ecommerce-sales-powerbi",
       
     },
@@ -89,7 +89,7 @@
       image: "p2.jpeg",
       description:
         "Build an Excel dashbord shows Total sales, Total orders, Total profit and Customers details.",
-      tools: ["SQL", "PostgreSQL", "Excel", "Data Visualization"],
+      tools: ["Excel"],
       insight:
         "Found that users who did not complete onboarding within 7 days were 3.4x more likely to churn within 60 days.",
       githubUrl: "https://github.com/your-github-username/customer-churn-sql",
@@ -102,7 +102,7 @@
       image: "49a5dfe8-31a9-4e78-b335-a314f0f819f3.jpeg",
       description:
         "Discovered Delhi local market sales-Total sales, Total order, Total customers and profit margin ..",
-      tools: ["Python", "Pandas", "Seaborn", "EDA", "Data Cleaning"],
+      tools: ["Power BI"],
       insight:
         " .",
       githubUrl: "https://github.com/your-github-username/marketing-funnel-eda-python",
@@ -110,12 +110,12 @@
     },
     {
       id: 4,
-      title: "Global Supply Chain & Delivery Delay Tracker",
-      category: "Tableau",
-      image: "images/project4.png",
+      title: "Grocery market performence and sales",
+      category: "Power BI",
+      image: "ebb5f171-7e07-422f-bb81-2e9edbe2e410.jpeg",
       description:
-        "Designed a Tableau storyboard monitoring shipping lead times, carrier reliability, and regional bottlenecks across fulfillment centers.",
-      tools: ["Tableau", "SQL", "Data Visualization", "EDA"],
+        "Designed a Powewr BI dashboard shows Grocery masrket performence, Total saqles, Total orders, Total customers and Profits.0",
+      tools: ["Power BI"],
       insight:
         "Pinpointed two transit hubs responsible for 41% of late deliveries, enabling route adjustments that cut delays by 18%.",
       githubUrl: "https://github.com/your-github-username/supply-chain-tableau",
@@ -124,24 +124,23 @@
     {
       id: 5,
       title: "Financial Budget vs. Actuals & Variance Model",
-      category: "Excel",
-      image: "images/project5.png",
+      category: "Tableau",
+      image: "d0c0d9c5-4807-42c2-a0c2-8797810814ba.jpeg",
       description:
-        "Created a dynamic Excel financial tracker using Power Query, XLOOKUP, Pivot Tables, and scenario toggles to monitor monthly budget variances.",
-      tools: ["Excel", "Power Query", "Data Cleaning"],
+        "This section compares food categories such as Pizza, Burger, Biryani, Chinese and South Indian. It helps identify the most popular food category among customers.",
+      tools: ["Tableau"],
       insight:
         "Automated 6 hours of weekly manual spreadsheet consolidation and flagged recurring software overruns early.",
       githubUrl: "https://github.com/your-github-username/budget-variance-excel",
       demoUrl: "https://github.com/your-github-username/budget-variance-excel#readme"
     },
     {
-      id: 6,
-      title: "Healthcare / Operations KPI & SLA Monitoring Report",
-      category: "Power BI",
-      image: "images/project6.png",
+      title: "Electronics sales across different countries worldwide",
+      category: "Tableau",
+      image: "df2929f1-e3f8-483b-b097-2901dbd53c2b.jpeg",
       description:
-        "Developed a multi-page analytics report tracking turnaround times, SLA compliance, and peak workload hours to improve resource allocation.",
-      tools: ["Power BI", "SQL", "DAX", "Data Visualization"],
+        "This Tableau project analyzes electronics sales across different countries worldwide. It focuses on total sales, profit, product categories, and country-wise performance.",
+      tools: ["Tableau"],
       insight:
         "Highlighted peak ticket/request surges between 11 AM and 2 PM, supporting staggered shift scheduling.",
       githubUrl: "https://github.com/your-github-username/operations-sla-powerbi",
